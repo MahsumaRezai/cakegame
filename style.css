@@ -1,201 +1,108 @@
+
 body{
     margin:0;
     font-family:tahoma;
-    background:linear-gradient(180deg,#ffd6e7,#fff5fa);
+    background:linear-gradient(to bottom,#ffd6e7,#fff5fa);
     text-align:center;
-    overflow-x:hidden;
 }
 
-/* سربرگ */
-
-.header{
-    background:linear-gradient(90deg,#9f8a93,#ff85c2);
+/* شروع */
+.start-screen{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:linear-gradient(90deg,#c4abb6,#ff85c2);
     color:white;
-    padding:25px;
-    border-bottom-left-radius:30px;
-    border-bottom-right-radius:30px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:10;
 }
 
-.header h1{
-    margin:8px;
-    font-size:32px;
-    color:white;
-    text-shadow:2px 2px 5px rgba(0,0,0,0.3);
-}
-
-.header h2{
-    margin:8px;
-    font-size:24px;
-    color:#fff8fc;
-}
-
-.header h3{
-    margin:8px;
-    font-size:22px;
-    color:#fff8fc;
-}
-
-.header h4{
-    margin:8px;
+.start-screen button{
+    padding:15px 30px;
     font-size:20px;
-    color:#fff0f7;
+    border:none;
+    border-radius:15px;
+    background:white;
+    color:#ff2f85;
+    cursor:pointer;
 }
 
-/* بخش بازی */
+/* هدر */
+.header{
+    background:#d8b8c6;
+    color:white;
+    padding:15px;
+}
 
+/* بازی */
 .game{
-    width:90%;
-    max-width:800px;
-    margin:25px auto;
+    max-width:750px;
+    margin:auto;
 }
 
-.chef{
-    font-size:100px;
-    animation:float 2s infinite ease-in-out;
-}
-
-/* انیمیشن */
-
-@keyframes float{
-
-    0%{
-        transform:translateY(0px);
-    }
-
-    50%{
-        transform:translateY(-10px);
-    }
-
-    100%{
-        transform:translateY(0px);
-    }
-
+.stars{
+    font-size:24px;
+    color:gold;
 }
 
 /* کیک */
-
 .cake-area{
     position:relative;
-    width:300px;
-    height:360px;
-    margin:20px auto;
+    width:260px;
+    height:320px;
+    margin:auto;
 }
 
-/* طبقه اول */
-
-.layer1{
-    width:240px;
-    height:80px;
-    background:#d2691e;
-    border-radius:25px;
+.layer1,.layer2,.layer3{
     position:absolute;
-    bottom:0;
-    left:30px;
     display:none;
-    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+    border-radius:20px;
 }
 
-/* طبقه دوم */
-
-.layer2{
-    width:200px;
-    height:70px;
-    background:#ff9ec7;
-    border-radius:25px;
-    position:absolute;
-    bottom:80px;
-    left:50px;
-    display:none;
-    box-shadow:0 5px 10px rgba(0,0,0,0.2);
-}
-
-/* طبقه سوم */
-
-.layer3{
-    width:160px;
-    height:60px;
-    background:#fff0f5;
-    border-radius:25px;
-    position:absolute;
-    bottom:150px;
-    left:70px;
-    display:none;
-    box-shadow:0 5px 10px rgba(0,0,0,0.2);
-}
-
-/* خامه */
-
-.layer1::before,
-.layer2::before,
-.layer3::before{
-
-    content:"";
-    position:absolute;
-    top:-12px;
-    left:0;
-    width:100%;
-    height:18px;
-    background:white;
-    border-radius:50px;
-
-}
-
-/* شمع */
+.layer1{width:220px;height:80px;bottom:0;left:20px;background:#d2691e;}
+.layer2{width:180px;height:70px;bottom:80px;left:40px;background:#ffb6c1;}
+.layer3{width:140px;height:60px;bottom:150px;left:60px;background:#fff0f5;}
 
 .candle{
     position:absolute;
-    bottom:215px;
-    left:132px;
-    font-size:45px;
+    bottom:210px;
+    left:120px;
+    font-size:40px;
     display:none;
 }
 
-/* سوالات */
-
+/* سوال */
 .question-box{
     background:white;
-    padding:30px;
-    border-radius:30px;
-    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    padding:20px;
+    margin:10px;
+    border-radius:20px;
 }
-
-.question{
-    font-size:28px;
-    color:#444;
-    margin-bottom:25px;
-    font-weight:bold;
-}
-
-/* دکمه ها */
 
 button{
     width:100%;
-    margin:12px 0;
-    padding:16px;
+    margin:10px 0;
+    padding:12px;
     border:none;
-    border-radius:18px;
-    background:linear-gradient(90deg,#ff4f9a,#ff85c2);
+    border-radius:12px;
+    background:#ff4f9a;
     color:white;
-    font-size:19px;
-    cursor:pointer;
-    transition:0.3s;
-    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    font-size:18px;
 }
 
-button:hover{
-
-    transform:scale(1.04);
-
-    background:linear-gradient(90deg,#ff2f85,#ff69b4);
-
+/* ریست */
+.restart{
+    background:#333;
+    margin-top:10px;
 }
 
-/* پیام نهایی */
-
-.message{
-    margin-top:25px;
-    font-size:32px;
-    color:#e91e63;
-    font-weight:bold;
+/* برد */
+.board{
+    background:white;
+    margin:15px;
+    padding:10px;
+    border-radius:15px;
 }

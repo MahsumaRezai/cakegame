@@ -1,63 +1,57 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>بازی آموزشی کیک پزی</title>
+<title>بازی کیک پزی</title>
 
 <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-<!-- سربرگ -->
-
-<div class="header">
-
-    <h1>مجتمع علمی فرهنگی سپهر اندیشه</h1>
-
-    <h2>موسسات تعلیمی خصوصی رسالت</h2>
-
-    <h3>موسسه تعلیمی خصوصی بوستان رسالت یک</h3>
-
-    <h4>مدرس: خانم نوروزی</h4>
-
+<!-- صفحه شروع -->
+<div id="startScreen" class="start-screen">
+    <h1>🎂 بازی کیک پزی آموزشی</h1>
+    <button onclick="startGame()">شروع بازی ▶️</button>
 </div>
 
-<!-- بازی -->
+<!-- هدر -->
+<div class="header">
+    <h2>مجتمع علمی فرهنگی سپهر اندیشه</h2>
+    <h3>موسسات تعلیمی خصوصی رسالت</h3>
+
+    <h3 >موسسات تعلیمی خصوصی   بوستان رسالت  يك</h3>
+
+    <h4>مدرس: خانم نوروزی</h4>
+</div>
 
 <div class="game">
 
+    <div class="stars" id="stars">⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐</div>
+
     <div class="chef">👩‍🍳</div>
 
-    <!-- کیک -->
-
     <div class="cake-area">
-
         <div class="layer1" id="layer1"></div>
-
         <div class="layer2" id="layer2"></div>
-
         <div class="layer3" id="layer3"></div>
-
         <div class="candle" id="candle">🕯️</div>
-
     </div>
 
-    <!-- سوالات -->
-
     <div class="question-box">
-
         <div class="question" id="question"></div>
-
         <div id="answers"></div>
-
     </div>
 
     <div class="message" id="message"></div>
+
+    <button class="restart" onclick="restartGame()">🔄 شروع دوباره</button>
+
+    <div class="board">
+        <h3>🏆 بهترین امتیاز</h3>
+        <div id="bestScore">0</div>
+    </div>
 
 </div>
 
