@@ -1,0 +1,201 @@
+body{
+    margin:0;
+    font-family:tahoma;
+    background:linear-gradient(180deg,#ffd6e7,#fff5fa);
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* سربرگ */
+
+.header{
+    background:linear-gradient(90deg,#9f8a93,#ff85c2);
+    color:white;
+    padding:25px;
+    border-bottom-left-radius:30px;
+    border-bottom-right-radius:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.header h1{
+    margin:8px;
+    font-size:32px;
+    color:white;
+    text-shadow:2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.header h2{
+    margin:8px;
+    font-size:24px;
+    color:#fff8fc;
+}
+
+.header h3{
+    margin:8px;
+    font-size:22px;
+    color:#fff8fc;
+}
+
+.header h4{
+    margin:8px;
+    font-size:20px;
+    color:#fff0f7;
+}
+
+/* بخش بازی */
+
+.game{
+    width:90%;
+    max-width:800px;
+    margin:25px auto;
+}
+
+.chef{
+    font-size:100px;
+    animation:float 2s infinite ease-in-out;
+}
+
+/* انیمیشن */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* کیک */
+
+.cake-area{
+    position:relative;
+    width:300px;
+    height:360px;
+    margin:20px auto;
+}
+
+/* طبقه اول */
+
+.layer1{
+    width:240px;
+    height:80px;
+    background:#d2691e;
+    border-radius:25px;
+    position:absolute;
+    bottom:0;
+    left:30px;
+    display:none;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* طبقه دوم */
+
+.layer2{
+    width:200px;
+    height:70px;
+    background:#ff9ec7;
+    border-radius:25px;
+    position:absolute;
+    bottom:80px;
+    left:50px;
+    display:none;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* طبقه سوم */
+
+.layer3{
+    width:160px;
+    height:60px;
+    background:#fff0f5;
+    border-radius:25px;
+    position:absolute;
+    bottom:150px;
+    left:70px;
+    display:none;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* خامه */
+
+.layer1::before,
+.layer2::before,
+.layer3::before{
+
+    content:"";
+    position:absolute;
+    top:-12px;
+    left:0;
+    width:100%;
+    height:18px;
+    background:white;
+    border-radius:50px;
+
+}
+
+/* شمع */
+
+.candle{
+    position:absolute;
+    bottom:215px;
+    left:132px;
+    font-size:45px;
+    display:none;
+}
+
+/* سوالات */
+
+.question-box{
+    background:white;
+    padding:30px;
+    border-radius:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+.question{
+    font-size:28px;
+    color:#444;
+    margin-bottom:25px;
+    font-weight:bold;
+}
+
+/* دکمه ها */
+
+button{
+    width:100%;
+    margin:12px 0;
+    padding:16px;
+    border:none;
+    border-radius:18px;
+    background:linear-gradient(90deg,#ff4f9a,#ff85c2);
+    color:white;
+    font-size:19px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+button:hover{
+
+    transform:scale(1.04);
+
+    background:linear-gradient(90deg,#ff2f85,#ff69b4);
+
+}
+
+/* پیام نهایی */
+
+.message{
+    margin-top:25px;
+    font-size:32px;
+    color:#e91e63;
+    font-weight:bold;
+}
